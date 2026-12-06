@@ -1,0 +1,301 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --bg-page: #fafafa;
+    --bg-surface: #ffffff;
+    --bg-subtle: #f4f4f5;
+    --border-color: #e4e4e7;
+    --text-main: #09090b;
+    --text-muted: #71717a;
+    --btn-primary-bg: #18181b;
+    --btn-primary-text: #ffffff;
+    --btn-primary-hover: #27272a;
+    --bar-fill: #18181b;
+}
+
+[data-bs-theme="dark"] {
+    --bg-page: #09090b;
+    --bg-surface: #111113;
+    --bg-subtle: #18181b;
+    --border-color: #27272a;
+    --text-main: #fafafa;
+    --text-muted: #a1a1aa;
+    --btn-primary-bg: #fafafa;
+    --btn-primary-text: #09090b;
+    --btn-primary-hover: #e4e4e7;
+    --bar-fill: #e4e4e7;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+}
+
+.app-container {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.top-nav {
+    background-color: var(--bg-surface);
+    border-color: var(--border-color) !important;
+}
+
+.brand-logo {
+    color: var(--text-main);
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: -0.02em;
+}
+
+.brand-mark {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    background-color: var(--text-main);
+    display: inline-block;
+}
+
+.panel-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+
+.section-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.metric-label {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.metric-value {
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+    font-variant-numeric: tabular-nums;
+}
+
+.btn-primary-custom {
+    background-color: var(--btn-primary-bg);
+    color: var(--btn-primary-text) !important;
+    border: 1px solid var(--btn-primary-bg);
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 7px;
+}
+
+.btn-primary-custom:hover {
+    background-color: var(--btn-primary-hover);
+    color: var(--btn-primary-text) !important;
+    border-color: var(--btn-primary-hover);
+}
+
+.btn-ghost {
+    background-color: transparent;
+    color: var(--text-muted);
+    border: 1px solid var(--border-color);
+    border-radius: 7px;
+    font-weight: 500;
+}
+
+.btn-ghost:hover {
+    background-color: var(--bg-subtle);
+    color: var(--text-main);
+}
+
+.action-link {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.action-link:hover {
+    color: var(--text-main);
+}
+
+.upcoming-strip {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-left: 3px solid #d97706;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 0.84rem;
+    color: var(--text-main);
+}
+
+.table-toolbar {
+    background-color: var(--bg-surface);
+    border-color: var(--border-color) !important;
+}
+
+.custom-input {
+    background-color: var(--bg-page);
+    border-color: var(--border-color);
+    color: var(--text-main);
+    border-radius: 7px;
+}
+
+.custom-input:focus {
+    background-color: var(--bg-surface);
+    border-color: var(--text-muted);
+    box-shadow: none;
+    color: var(--text-main);
+}
+
+.custom-table {
+    --bs-table-bg: transparent;
+    --bs-table-border-color: var(--border-color);
+}
+
+.custom-table thead th {
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+    background-color: var(--bg-subtle);
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.custom-table tbody tr {
+    transition: background-color 0.15s ease;
+}
+
+.custom-table tbody tr:hover {
+    background-color: var(--bg-subtle);
+}
+
+.custom-table tbody td,
+.custom-table tbody th {
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+.custom-table tbody tr:last-child td,
+.custom-table tbody tr:last-child th {
+    border-bottom: 0;
+}
+
+.sub-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 7px;
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+    font-weight: 600;
+    font-size: 0.82rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.sub-name {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-main);
+    text-transform: capitalize;
+    line-height: 1.2;
+}
+
+.sub-category {
+    font-size: 0.76rem;
+    color: var(--text-muted);
+}
+
+.day-pill {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 500;
+    padding: 2px 7px;
+    border-radius: 5px;
+    margin-left: 6px;
+}
+
+.pill-neutral {
+    background-color: var(--bg-subtle);
+    color: var(--text-muted);
+}
+
+.pill-soon {
+    background-color: rgba(217, 119, 6, 0.14);
+    color: #d97706;
+}
+
+.pill-today {
+    background-color: rgba(220, 38, 38, 0.14);
+    color: #ef4444;
+}
+
+.row-action-btn {
+    background: transparent;
+    border: 0;
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.row-action-btn:hover {
+    background-color: var(--bg-page);
+    color: var(--text-main);
+}
+
+.row-action-btn.delete-btn:hover {
+    background-color: rgba(220, 38, 38, 0.12);
+    color: #ef4444;
+}
+
+.row-paused {
+    opacity: 0.45;
+}
+
+.custom-progress {
+    height: 6px;
+    background-color: var(--bg-subtle);
+    border-radius: 99px;
+}
+
+.category-bar {
+    background-color: var(--bar-fill);
+    border-radius: 99px;
+}
+
+.custom-modal {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+}
+
+.custom-modal .modal-header,
+.custom-modal .modal-footer {
+    border-color: var(--border-color) !important;
+}
+
+.site-footer {
+    background-color: var(--bg-surface);
+    border-color: var(--border-color) !important;
+}
+
+.footer-text {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+}
