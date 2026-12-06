@@ -4,7 +4,7 @@
 
 HTML, CSS, JavaScript ve Bootstrap 5 kullanılarak geliştirilmiş kişisel abonelik takip ve bütçe yönetim uygulamasıdır. Proje kapsamında aylık ve yıllık dijital aboneliklerin, ödeme günlerinin ve kategori bazlı harcamaların tek ekrandan takip edilebilmesi hedeflenmiştir.
 
-(  <img width="1857" height="868" alt="Ekran görüntüsü 2026-12-06 231045" src="https://github.com/user-attachments/assets/c4496126-70eb-44b4-b7e7-bf8f71a3fc1b" /> )
+  <img width="1857" height="868" alt="Ekran görüntüsü 2026-12-06 231045" src="https://github.com/user-attachments/assets/c4496126-70eb-44b4-b7e7-bf8f71a3fc1b" /> 
 
 
 ## ✨ Özellikler
